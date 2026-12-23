@@ -4,7 +4,9 @@ I am finishing my Bachelor's Degree in Informatics Engineering at UPC (Barcelona
 
 I am looking for a developer job from February 2027, in Barcelona, remote or abroad.
 
-**[Website and CV](https://dcalvoespases.github.io/)** · **[LinkedIn](https://www.linkedin.com/in/david-calvo-espases/)** · **dcalvoespases@gmail.com**
+- **Website and CV:** [dcalvoespases.github.io](https://dcalvoespases.github.io/)
+- **LinkedIn:** [david-calvo-espases](https://www.linkedin.com/in/david-calvo-espases/)
+- **Email:** dcalvoespases<span>@</span>gmail.com
 
 ### Projects
 
